@@ -1,0 +1,16 @@
+{
+	"id" : "AndroidTV",
+	"name" : "Android TV",
+	"description" : "Plugin pour piloter les Android TV et autres équipements Android",
+	"licence" : "AGPL",
+	"author" : "Michael HALBOUT",
+	"require" : "3.0",
+	"category" : "multimedia",
+	"compatibility" : ["miniplus","smart","rpi","docker","diy","mobile","v4"],
+	"hasDependency" : true,
+	"hasOwnDeamon" : true,
+	"maxDependancyInstallTime" : 30,
+ 	"documentation" : "http://mika-nt28.github.io/Documentations/AndroidTV/#language#/",
+	"changelog" : "https://mika-nt28.github.io/Documentations/AndroidTV/#language#/changelog",
+  "issue": "https://github.com"
+}

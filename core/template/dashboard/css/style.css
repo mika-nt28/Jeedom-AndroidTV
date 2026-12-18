@@ -1,0 +1,329 @@
+.AndroidTV_widget {
+    width: 250px !important;
+    height: 340px !important;
+    font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: rgb(48, 88, 113) !important;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+.AndroidTV_widget .uppart {
+    height: 260px;
+    width: 250px;
+    z-index: 2;
+}
+
+.AndroidTV_widget .power_set {
+    position: absolute;
+    top: 7px;
+    right: 5px;
+    cursor: pointer;
+    z-index: 0;
+  	background: transparent !important;
+	color: white !important;
+}
+
+.AndroidTV_widget .reboot {
+    position: absolute;
+    top: 7px;
+    left: 5px;
+    cursor: pointer;
+    z-index: 0;
+  	background: transparent !important;
+	color: white !important;
+}
+
+.AndroidTV_widget .title {
+    font-size: 1.5em;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.AndroidTV_widget .jaquette {
+    width: 250px;
+    height: 160px;
+}
+
+.AndroidTV_widget .affiche {
+    width: 150px;
+    height: auto;
+    position: absolute;
+    margin-left: -95px;
+    z-index: 7;
+    border-radius: 10%;
+}
+
+.AndroidTV_widget .affiche:hover {
+    width: 150px;
+    height: auto;
+    position: absolute;
+    margin-left: -95px;
+    z-index: 7;
+    border-radius: 10%;
+  	filter:blur(5px);
+}
+
+.AndroidTV_widget .icons img{
+    margin-top: -8px;
+    border-radius: 10%;
+    width: 40px;
+    height: auto;
+    z-index: 7;
+}
+
+.AndroidTV_widget .commandes{
+  	padding-top:5px;
+}
+
+.AndroidTV_widget .leftpanel {
+    text-align: left;
+    width: 250px;
+    height: 316px;
+    float: left;
+    position: absolute;
+    z-index: 10;
+    left: -250px;
+	background: rgba(0, 0, 0, 0.7);
+  	top: 24px;
+}
+
+.AndroidTV_widget .rightpanel {
+    padding-left: 20px;
+      width: 250px;
+      height: 316px;
+      float: left;
+      position: absolute;
+      z-index: 10;
+      right: -250px;
+      background: rgba(0, 0, 0, 0.9);
+        top: 24px;
+  }
+  
+  .AndroidTV_widget .downpanel {
+      width: 250px;
+      height: 316px;
+      float: left;
+      position: absolute;
+      z-index: 10;
+      background: rgba(0, 0, 0, 0.9);
+        top: 340px;
+  }
+
+.AndroidTV_widget .leftRafter {
+    width: 15px;
+    height: 40px;
+    position: absolute;
+    top: 143.5px;
+    left: 5px;
+    cursor: pointer;
+    -ms-transform: rotate(180deg);
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+    z-index: 4;
+    opacity: 0.3;
+}
+
+.AndroidTV_widget .leftRafter2 {
+    width: 15px;
+    height: 40px;
+    position: absolute;
+    top: 119.5px;
+    right: 5px;
+    cursor: pointer;
+    -ms-transform: rotate(180deg);
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+    z-index: 4;
+    opacity: 0.6;
+}
+.AndroidTV_widget .leftRafter:hover {
+    opacity: 1;
+}
+.AndroidTV_widget .leftRafter2:hover {
+    opacity: 1;
+}
+
+.AndroidTV_widget .leftpanel .leftRafter2 {
+    -ms-transform: rotate(0deg);
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+}
+
+.AndroidTV_widget .rightRafter {
+    width: 15px;
+    height: 40px;
+    position: absolute;
+    top: 143.5px;
+    right: 5px;
+    cursor: pointer;
+    z-index: 4;
+    opacity: 0.3;
+}
+
+.AndroidTV_widget .rightRafter2 {
+    width: 15px;
+    height: 40px;
+    position: absolute;
+    top: 119.5px;
+    left: 5px;
+    cursor: pointer;
+    z-index: 4;
+    opacity: 0.6;
+}
+
+.AndroidTV_widget .rightRafter:hover {
+    opacity: 1;
+}
+.AndroidTV_widget .rightRafter2:hover {
+    opacity: 1;
+}
+
+.AndroidTV_widget .rightpanel .rightRafter {
+    -ms-transform: rotate(180deg);
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+
+.AndroidTV_widget .rightpanel .rightRafter2 {
+    -ms-transform: rotate(180deg);
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+
+.AndroidTV_widget .downRafter {
+    width: 15px;
+    height: 40px;
+    position: absolute;
+    top: 309.5px;
+    right: 118px;
+    cursor: pointer;
+  	-ms-transform: rotate(90deg);
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+    z-index: 4;
+    opacity: 0.3;
+}
+
+.AndroidTV_widget .downRafter2 {
+    width: 15px;
+    height: 40px;
+    position: absolute;
+    top: -12.5px;
+    left: 118px;
+    cursor: pointer; 
+  	-ms-transform: rotate(90deg);
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+    z-index: 4;
+    opacity: 0.6;
+}
+
+.AndroidTV_widget .downRafter:hover {
+    opacity: 1;
+}
+.AndroidTV_widget .downRafter2:hover {
+    opacity: 1;
+}
+
+.AndroidTV_widget .downpanel .downRafter {
+    -ms-transform: rotate(270deg);
+    -webkit-transform: rotate(270deg);
+    transform: rotate(270deg);
+}
+
+.AndroidTV_widget .downpanel .downRafter2 {
+    -ms-transform: rotate(270deg);
+    -webkit-transform: rotate(270deg);
+    transform: rotate(270deg);
+}
+
+.AndroidTV_widget .info_data {
+    font-size: 1em;
+  	color: white !important;
+}
+
+.AndroidTV_widget .play_state {
+    font-size: 1em;
+  	color: white !important;
+}
+
+.AndroidTV_widget .downpart {
+    height: 51px;
+    width: 250px;
+}
+
+.AndroidTV_widget .AndroidrcContent {
+	display: block;
+	margin-left: 24px;
+	overflow: hidden;
+	position: relative;
+	table-layout: fixed;
+	width: 200px;
+	height: 20px;
+  	color: white;
+}
+.AndroidTV_widget .message {
+	display: block;
+	margin-left: -10%;
+	font-size: 1.2rem;
+	text-align: left;
+	animation: defilement 20s infinite linear;
+}
+.AndroidTV_widget .message:after {
+	content: attr(data-text);
+	position: absolute;
+	white-space: nowrap;
+	padding-left: 10px;
+}
+ @keyframes defilement {
+ 0%, 100% {
+margin-left:250px;
+}
+ 99.99% {
+ margin-left:-100%;
+}
+}
+
+.AndroidTV_widget .volume_musiccast_widget {
+    position: absolute;
+    width: 250px;
+    bottom: 15px;
+}
+
+.AndroidTV_widget .bouton_sup_volume {
+    opacity: 0.5;
+    cursor: pointer;
+    position: absolute;
+    bottom: 55px;
+    left: 5px;
+}
+
+.AndroidTV_widget .volumeDownpart {
+    height: 51px;
+    width: 250px;
+    z-index: 7;
+}
+
+.AndroidTV_widget .slider.slider-horizontal{
+  margin-top: 10px;
+}
+
+.AndroidTV_widget .powerDevice{
+    position : absolute;
+    font-size : 1em; 
+    z-index:4;
+    opacity:1;
+  cursor: pointer;
+  top: 2px;
+  right: 0px;
+    background: transparent !important;
+  color: white !important;
+}
+.AndroidTV_widget .powerDevice:hover{
+  opacity:0.7;
+}
+
+#power{
+  width : 60px;
+}

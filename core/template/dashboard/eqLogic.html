@@ -1,0 +1,197 @@
+<div class="eqLogic eqLogic-widget noResize AndroidTV_widget AndroidTV" data-version="#version#"
+style="text-align:center; width: 250px;border:#border#;border-radius:#border-radius#;background-color: rgb(48, 88, 113) !important;color: #color#;#style#;height:350px;"
+data-eqLogic_id="#id#" data-eqLogic_uid="#uid#">
+<link rel="stylesheet" href="plugins/AndroidTV/core/template/dashboard/css/style.css"/>
+<center class="widget-name" style="background-color: rgb(48, 88, 113) !important;">
+	<span style="font-size: 1.2em;#hideEqLogicName#;"><a href="#eqLink#">#name_display# <span class="object_name">#object_name#</span></a></span>
+</center>
+<a class="reboot cmd pull-left noRefresh" style="display:#reboot_display#" id="reboot" data-cmd_id="#reboot_id#" title="Reboot" onclick="jeedom.cmd.execute({id: #reboot_id#});"><i class="fa fa-ban"></i></a>
+<!--<a class="power_set cmd pull-left noRefresh" id="power_set" data-cmd_id="#power_set_id#" title="Allumer/Eteindre" onclick="jeedom.cmd.execute({id: #power_set_id#});"><i class="fa fa-power-off"></i></a>-->
+  
+<a class="powerDevice cmd turnOn" id="Off" data-cmd_id="#On_id#" title="Off" onclick="jeedom.cmd.execute({id: #On_id#});"><img id="power" src='plugins/AndroidTV/core/template/dashboard/img/Off.png'/></a>
+<a class="powerDevice cmd turnOff" id="On" data-cmd_id="#Off_id#" title="On" onclick="jeedom.cmd.execute({id: #Off_id#});"><img id="power" src='plugins/AndroidTV/core/template/dashboard/img/On.png'/></a>
+
+<div class="leftpanel">
+    <div style="margin-left : 7px;overflow: auto;height: 327px;">
+        <legend style="color : white;margin-bottom: 4px !important;text-align: center !important;width: 205px;border-bottom: 2px solid white;"><b>Informations :</b></legend>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Nom :</b> #name# #volume_status#</a><br>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Type :</b> #type#</a><br>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Version :</b> #version_android#</a><br>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Résolution :</b> #resolution#</a><br>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Disk :</b> #disk_total#Gb  #disk_free# free</a><br>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Niveau batterie :</b> #battery_level# %</a><br>
+        <a class="info_data" style="text-decoration: none; cursor:default !important;"><b>Statut batterie :</b> #battery_status#</a><br>
+        <a class="play_state" style="text-decoration: none; cursor:default !important;"><b>Statut lecture :</b> #play_state#</a><br>
+        <a class="play_state" style="text-decoration: none; cursor:default !important;"><b>Ip :</b> #ip#</a><br>
+        <a class="play_state" style="text-decoration: none; cursor:default !important;"><b>Mac :</b> #mac#</a><br>
+        <img class="leftRafter2" src="plugins/AndroidTV/core/template/img/chevron.png" title="Infos" onClick="panelLeftClose#id#()"/>
+    </div>
+</div>
+
+
+<div class="rightpanel">
+    <div style="margin-right : 7px;overflow: auto;height: 327px;">
+        <legend style="color : white;margin-bottom: 4px !important;text-align: center !important;width: 205px;border-bottom: 2px solid white;">Applications</legend>
+        #applis#
+        <img class="rightRafter2" src="plugins/AndroidTV/core/template/img/chevron.png" onClick="panelRightClose#id#()"/>
+    </div>
+</div>
+  
+<div class="downpanel">
+    <div style="overflow: auto;height: 316px;">
+        <legend style="color : white;margin-bottom: 4px !important;text-align: center !important;width: 233px;border-bottom: 2px solid white;">InPut</legend>
+      	#hdmis#
+        <img class="downRafter2" src="plugins/AndroidTV/core/template/img/chevron.png" onClick="panelDownClose#id#()"/>
+    </div>
+</div>
+  
+<img class="rightRafter" src="plugins/AndroidTV/core/template/img/chevron.png" onClick="panelRight#id#()"/>
+<img class="leftRafter" src="plugins/AndroidTV/core/template/img/chevron.png" onclick="panelLeft#id#()"/>
+<img class="downRafter" src="plugins/AndroidTV/core/template/img/chevron.png" onclick="panelDown#id#()"/>
+
+<div class="uppart">
+    <div class="jaquette">
+      	<a class="btn cmd volume_up pull-left noRefresh" data-cmd_id="#volume+_id#" style="background: transparent !important;
+color: white !important;margin-left: 4px;"  title="Volume+" onclick="jeedom.cmd.execute({id: #volume+_id#});"> <i class="fa fa-volume-up fa-lg" style="color:black"></i></a>
+        <a class="btn cmd volume_down pull-left noRefresh" data-cmd_id="#volume-_id#" style="background: transparent !important;
+color: white !important;margin-top: 33px;margin-left: -38px;" title="Volume-" onclick="jeedom.cmd.execute({id: #volume-_id#});"><i class="fa fa-volume-down fa-lg" style="color:black"></i></a>
+        <img class="affiche" src="#thumbnail#", onclick="screencap#id#()">
+        <a class="btn cmd volume_up pull-right noRefresh" data-cmd_id="#chaine+_id#" style="background: transparent !important;
+color: white !important;"  title="Chaine+" onclick="jeedom.cmd.execute({id: #chaine+_id#});"> <i class="fa fa-plus-circle fa-lg" style="color:black"></i></a>
+        <a class="btn cmd volume_up pull-right noRefresh" data-cmd_id="#chaine-_id#" style="background: transparent !important;
+color: white !important;margin-top: 33px;margin-right: -36px;"  title="Chaine-" onclick="jeedom.cmd.execute({id: #chaine-_id#});"> <i class="fa fa-minus-circle fa-lg" style="color:black"></i></a>
+    </div>
+    <div class="AndroidrcContent"><span class="message">#title#</span> </div>
+
+    <div style="white-space:nowrap;text-align: center">
+        <a class="btn cmd" style="display:inline;background: transparent !important;
+color: white !important;" data-cmd_id="#up_id#" title="Up" onclick="jeedom.cmd.execute({id: #up_id#});"><i class="fa fa-chevron-up"></i></a>
+    </div>
+    <div style="white-space:nowrap;text-align: center">
+        <a class="btn cmd noRefresh" style="display:inline;background: transparent !important;
+color: white !important;" data-cmd_id="#left_id#" title="Left" onclick="jeedom.cmd.execute({id: #left_id#});"><i class="fa fa-chevron-left"></i></a>
+        <a class="btn cmd noRefresh" style="display:inline;background: transparent !important;
+color: white !important;" data-cmd_id="#enter_id#" title="Enter" onclick="jeedom.cmd.execute({id: #enter_id#});"><i class="fa fa-check"></i></a>
+        <a class="btn cmd noRefresh" style="display:inline;background: transparent !important;
+color: white !important;" data-cmd_id="#right_id#" title="Right" onclick="jeedom.cmd.execute({id: #right_id#});"><i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div style="white-space:nowrap;text-align: center">
+        <a class="btn cmd" style="display:inline;background: transparent !important;
+color: white !important;" data-cmd_id="#down_id#" title="Down" onclick="jeedom.cmd.execute({id: #down_id#});"><i class="fa fa-chevron-down"></i></a>
+    </div>
+</div>
+<img src="plugins/AndroidTV/core/template/img/sound.png" height="15px" width="15px"
+class="bouton_sup_volume" onclick="volume_AndroidTV#id#('bouton')"/>
+<div class="downpart" style="background: #sub-background-color#;">
+    <div class="commandes" style="white-space:nowrap;text-align: center">
+        <a class="btn cmd noRefresh" style="display:#mainmenu_id_display#;background: transparent !important;
+color: white !important;" data-cmd_id="#mainmenu_id#" title="Home" onclick="jeedom.cmd.execute({id: #mainmenu_id#});"><i class="fa fa-home fa-lg"></i></a>
+        <a class="btn cmd noRefresh" style="display:#return_id_display#;background: transparent !important;
+color: white !important;" data-cmd_id="#return_id#" title="Back" onclick="jeedom.cmd.execute({id: #return_id#});"><i class="fa fa-undo fa-lg"></i></a>
+        <a class="btn cmd noRefresh" style="display:#play_id_display#;background: transparent !important;
+color: white !important;" data-cmd_id="#play_id#" title="Play/Pause" onclick="jeedom.cmd.execute({id: #play_id#});"><i class=#play_pause#></i></a>
+        <a class="btn cmd noRefresh" style="display:#stop_id_display#;background: transparent !important;
+color: white !important;" data-cmd_id="#stop_id#" title="Stop" onclick="jeedom.cmd.execute({id: #stop_id#});"><i class="fa fa-stop fa-lg"></i></a>
+        <a class="btn cmd noRefresh" style="display:#mute_id_display#;background: transparent !important;
+color: white !important;" data-cmd_id="#mute_id#" title="Mute" onclick="jeedom.cmd.execute({id: #mute_id#});"><i class="fa fa-volume-off fa-lg"></i></a>
+    </div>
+</div>
+<div class="volumeDownpart" style="display:none;background-color: #sub-background-color#;">
+    <img src="plugins/AndroidTV/core/template/img/working.png" height="15px" width="15px" class="bouton_sup_volume" onclick="volume_AndroidTV#id#('volume')"/>
+    <div class="volume_AndroidTV_widget" style="margin-left: 40px;">
+        <div class="volume cmd noRefresh" data-cmd_id="#setVolume_id#" style="width: 180px;top: 19px;" value="#volume_status#"></div>
+    </div>
+</div>
+
+<span class="statusCmd" style="position : absolute;left : 5px;bottom : 0px;width : 30px;height : 30px;z-index: 1030;"></span>
+
+<script>
+//if ('#power_state#' === 1) {
+//    $(".AndroidTV[data-eqLogic_id=#id#] .power_set").css("color","red!important");
+//}
+  
+if('#power_state#' == 1){
+	$('.eqLogic[data-eqLogic_id=#id#] .cmd.turnOn').hide(1);
+} else if('#power_state#' == 0){
+	$('.eqLogic[data-eqLogic_id=#id#] .cmd.turnOff').hide(1);           
+} else {
+	$('.eqLogic[data-eqLogic_id=#id#] .cmd.turnOff').hide(1);           
+};
+
+function panelLeft#id#()
+{
+    $(".AndroidTV[data-eqLogic_id=#id#] .leftpanel").animate({left: "0px"});
+    panelRightClose#id#();
+}
+
+function panelLeftClose#id#()
+{
+    $(".AndroidTV[data-eqLogic_id=#id#] .leftpanel").animate({left: "-250px"});
+}
+
+function panelRight#id#()
+{
+    $(".AndroidTV[data-eqLogic_id=#id#] .rightpanel").animate({right: "0px"});
+    panelLeftClose#id#();
+}
+function panelRightClose#id#()
+{
+    $(".AndroidTV[data-eqLogic_id=#id#] .rightpanel").animate({right: "-250px"});
+}
+ 
+function panelDown#id#()
+{
+    $(".AndroidTV[data-eqLogic_id=#id#] .downpanel").animate({top: "24px"});
+    panelLeftClose#id#();
+}
+function panelDownClose#id#()
+{
+    $(".AndroidTV[data-eqLogic_id=#id#] .downpanel").animate({top: "340px"});
+}
+
+
+
+function volume_AndroidTV#id#(bouton)
+{
+    if (bouton === 'bouton') {
+        $('.AndroidTV[data-eqLogic_id=#id#] .volumeDownpart').css('display', 'block');
+        $('.AndroidTV[data-eqLogic_id=#id#] .downpart').css('display', 'none');
+    } else if (bouton === 'volume') {
+        $('.AndroidTV[data-eqLogic_id=#id#] .volumeDownpart').css('display', 'none');
+        $('.AndroidTV[data-eqLogic_id=#id#] .downpart').css('display', 'block');
+    }
+}
+
+$(".AndroidTV[data-eqLogic_id=#id#] .volume").slider({
+    min: 0,
+    max: 15,
+    range: "min",
+    value: ('#volume_status#' === '') ? 0 : parseInt('#volume_status#')
+});
+$(".AndroidTV[data-eqLogic_id=#id#] .slider.slider-horizontal").css('z-index', 1);
+$(".AndroidTV[data-eqLogic_id=#id#] .slider.slider-horizontal").css('padding-top', '20px');
+$(".AndroidTV[data-eqLogic_id=#id#] .volume").on('slidestop', function (event, ui) {
+    jeedom.cmd.execute({id: '#setVolume_id#', value: {slider: ui.value}});
+});
+$(".AndroidTV[data-eqLogic_id=#id#] .ui-slider-handle").css("background", "transparent");
+$(".AndroidTV[data-eqLogic_id=#id#] .ui-slider-handle").css("border-color", "transparent");
+$(".AndroidTV[data-eqLogic_id=#id#] .ui-slider-handle").append('<i class="fa fa-volume-up" style="color:black;font-size:1.1em;margin-top:1px;cursor:pointer" title="Volume"></i>');
+
+function screencap#id#()
+{
+    $('#md_modal').dialog({
+        width : 850,
+        height: 540,
+        autoOpen: false,
+        modal: true,
+        refresh: true,
+        closeOnEscape: true,
+        resizable: false,
+        title: '#name_display# - Capture d\'écran'
+    });
+    $('#md_modal').load('index.php?v=d&plugin=AndroidTV&modal=screencap.AndroidTV&id=#id#&ip=#ip#');
+    $('#md_modal').dialog('open');
+}
+
+</script>
+</div>
